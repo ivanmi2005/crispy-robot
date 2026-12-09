@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "generated_at": "2026-11-26T15:21:45.956187+00:00",
-  "total_unique": 356,
-  "total_found": 500,
-  "total_duplicates": 144,
+  "generated_at": "2026-12-09T20:10:34.798065+00:00",
+  "total_unique": 732,
+  "total_found": 879,
+  "total_duplicates": 147,
   "sort_order": [
     "CATEGORIA",
     "CANAL",
@@ -14,9 +14,9 @@
   ],
   "provider_counts": {
     "elcano": 0,
-    "sporttv": 147,
+    "sporttv": 150,
     "newloop": 65,
-    "resto": 144
+    "resto": 517
   },
   "sources": [
     {
@@ -36,21 +36,21 @@
     {
       "label": "Lista 1",
       "type": "url",
-      "found": 144,
-      "added": 144,
+      "found": 113,
+      "added": 113,
       "duplicates": 0
     },
     {
-      "label": "Texto 2",
+      "label": "Sport TV by TokyoGhoull.m3u",
       "type": "file",
-      "found": 144,
-      "added": 0,
-      "duplicates": 144
+      "found": 554,
+      "added": 407,
+      "duplicates": 147
     }
   ],
   "outputs": {
     "acestream": "published/lista_acestream_unificada.m3u",
     "local": "published/lista_local_unificada.m3u"
   },
-  "request_id": "1795706483546-c8c6d08b-1cbc-4839-92e0-278336865ea0"
+  "request_id": "1796847023768-ca1f2bca-a51e-4b46-9c0b-d13ec79fd159"
 }
