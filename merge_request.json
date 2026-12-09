@@ -1,6 +1,6 @@
 {
-  "request_id": "1796846270447-69d9ad89-2b3b-49ce-8b5d-32b4c8183698",
-  "requested_at": "2026-12-09T19:57:50.447Z",
+  "request_id": "1796847023768-ca1f2bca-a51e-4b46-9c0b-d13ec79fd159",
+  "requested_at": "2026-12-09T20:10:23.768Z",
   "sources": [
     {
       "label": "Lista 1",
@@ -9,9 +9,9 @@
       "enabled": true
     },
     {
-      "label": "Lista 2",
-      "type": "url",
-      "url": "https://ipfs.io/ipns/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/hashes_acestream.m3u",
+      "label": "Sport TV by TokyoGhoull.m3u",
+      "type": "file",
+      "path": "web_sources/source_2.m3u",
       "enabled": true
     }
   ],
