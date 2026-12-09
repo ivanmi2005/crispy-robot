@@ -1,17 +1,17 @@
 {
-  "request_id": "1795706483546-c8c6d08b-1cbc-4839-92e0-278336865ea0",
-  "requested_at": "2026-11-26T15:21:23.546Z",
+  "request_id": "1796846270447-69d9ad89-2b3b-49ce-8b5d-32b4c8183698",
+  "requested_at": "2026-12-09T19:57:50.447Z",
   "sources": [
     {
       "label": "Lista 1",
       "type": "url",
-      "url": "https://ipfs2.bytokyo.dpdns.org/k51qzi5uqu5di462t7j4vu4akwfhvtjhy88qbupktvoacqfqe9uforjvhyi4wr/hashes_acestream.m3u",
+      "url": "https://ipfs.bytokyo.dpdns.org/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/hashes_acestream.m3u",
       "enabled": true
     },
     {
-      "label": "Texto 2",
-      "type": "file",
-      "path": "web_sources/source_2.m3u",
+      "label": "Lista 2",
+      "type": "url",
+      "url": "https://ipfs.io/ipns/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/hashes_acestream.m3u",
       "enabled": true
     }
   ],
